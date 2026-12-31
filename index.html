@@ -282,6 +282,32 @@ footer {
   html { scroll-behavior: auto; }
 }
 
+
+    /* Screenshots */
+    .shots { display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); gap: 10px; }
+    .shots.three { --cols: 3; }
+    .shot {
+      position: relative;
+      aspect-ratio: 9 / 16;
+      width: 100%;
+      max-width: 200px;
+      justify-self: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--muted);
+      background: var(--tint);
+      border: 2px dashed var(--sdg);
+      border-radius: 12px;
+      overflow: hidden;
+      overflow-wrap: anywhere;
+    }
+    .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: var(--surface); opacity: 0; }
+    .shot img.ok { opacity: 1; }
+
 </style>
 </head>
 <body>
@@ -356,6 +382,16 @@ footer {
         <div class="video">
           <iframe src="https://www.youtube.com/embed/eRzxw2ytGCY" title="Video demonstration of Lab 1: User Interface" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
+        <div>
+          <h4>Screenshots</h4>
+          <div class="shots">
+            <figure class="shot">
+              <span>Screenshot 1<br>images/lab1-1.png</span>
+              <img src="images/lab1-1.png" alt="Lab 1 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+              <p>Basic layout</p>
+            </figure>
+          </div>
+        </div>
         <div class="reflection">
           <h4>Reflection</h4>
           <p>This lab helped me understand the basics of Android layouts and how different UI components are arranged on the screen. I learned how to use basic Jetpack Compose components to create a simple and organised user interface.</p>
@@ -368,6 +404,19 @@ footer {
         <p>Responding to user input with TextField, Button and Compose state management.</p>
         <div class="video">
           <iframe src="https://www.youtube.com/embed/esryqXkkOxM" title="Video demonstration of Lab 2: Interaction" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div>
+          <h4>Screenshots</h4>
+          <div class="shots">
+            <figure class="shot">
+              <span>Screenshot 1<br>images/lab2-1.png</span>
+              <img src="images/lab2-1.png" alt="Lab 2 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+            <figure class="shot">
+              <span>Screenshot 2<br>images/lab2-2.png</span>
+              <img src="images/lab2-2.png" alt="Lab 2 app screenshot 2" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+          </div>
         </div>
         <div class="reflection">
           <h4>Reflection</h4>
@@ -382,6 +431,19 @@ footer {
         <div class="video">
           <iframe src="https://www.youtube.com/embed/SfaM_3O1HH4" title="Video demonstration of Lab 3: Material Design" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
+        <div>
+          <h4>Screenshots</h4>
+          <div class="shots">
+            <figure class="shot">
+              <span>Screenshot 1<br>images/lab3-1.png</span>
+              <img src="images/lab3-1.png" alt="Lab 3 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+            <figure class="shot">
+              <span>Screenshot 2<br>images/lab3-2.png</span>
+              <img src="images/lab3-2.png" alt="Lab 3 app screenshot 2" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+          </div>
+        </div>
         <div class="reflection">
           <h4>Reflection</h4>
           <p>This lab helped me understand how Material Design can improve the appearance and consistency of an Android application. I learned how to customise colours, typography, themes and UI components to create a more attractive user experience.</p>
@@ -395,6 +457,19 @@ footer {
         <div class="video">
           <iframe src="https://www.youtube.com/embed/kG87gCEyLTU" title="Video demonstration of Lab 4: Navigation" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
+        <div>
+          <h4>Screenshots</h4>
+          <div class="shots">
+            <figure class="shot">
+              <span>Screenshot 1<br>images/lab4-1.png</span>
+              <img src="images/lab4-1.png" alt="Lab 4 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+            <figure class="shot">
+              <span>Screenshot 2<br>images/lab4-2.png</span>
+              <img src="images/lab4-2.png" alt="Lab 4 app screenshot 2" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+          </div>
+        </div>
         <div class="reflection">
           <h4>Reflection</h4>
           <p>In this lab, I learned how to navigate between different screens using Jetpack Compose Navigation. I also understood how shared data and application states can be managed using ViewModel, making the application easier to organise and maintain.</p>
@@ -407,6 +482,19 @@ footer {
         <p>Storing data locally using Entity, DAO and Database, managed through ViewModel.</p>
         <div class="video">
           <iframe src="https://www.youtube.com/embed/jLd5unKtuzA" title="Video demonstration of Lab 5: Room Database" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div>
+          <h4>Screenshots</h4>
+          <div class="shots">
+            <figure class="shot">
+              <span>Screenshot 1<br>images/lab5-1.png</span>
+              <img src="images/lab5-1.png" alt="Lab 5 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+            <figure class="shot">
+              <span>Screenshot 2<br>images/lab5-2.png</span>
+              <img src="images/lab5-2.png" alt="Lab 5 app screenshot 2" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+          </div>
         </div>
         <div class="reflection">
           <h4>Reflection</h4>
@@ -431,6 +519,23 @@ footer {
           <iframe src="https://www.youtube.com/embed/ji1YHdugrjA" title="EcoFind Project 1 video presentation" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
         <div>
+          <h4>Screenshots</h4>
+          <div class="shots three">
+            <figure class="shot">
+              <span>Screenshot 1<br>images/project1-1.png</span>
+              <img src="images/project1-1.png" alt="Project 1 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+            <figure class="shot">
+              <span>Screenshot 2<br>images/project1-2.png</span>
+              <img src="images/project1-2.png" alt="Project 1 app screenshot 2" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+            <figure class="shot">
+              <span>Screenshot 3<br>images/project1-3.png</span>
+              <img src="images/project1-3.png" alt="Project 1 app screenshot 3" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+          </div>
+        </div>
+        <div>
           <h4>Problem Statement</h4>
           <p>Many households throw recyclable items into general waste because they do not know what can be recycled, where the nearest recycling centre is, or that recycling can earn them money. This causes increases in landfill waste and pollution and wastes useful materials. EcoFind is a mobile app that helps users find nearby recycling centres, check how to recycle common items, calculate the money earned from items they recycle, and report littering problems. By tracking their recycling and earnings, users are encouraged to build sustainable habits and reduce waste.</p>
         </div>
@@ -438,7 +543,6 @@ footer {
           <h4>Lessons Learned</h4>
           <p>Through this project, I gained experience in developing a multi-screen Android application using Kotlin and Jetpack Compose. I learned how to implement navigation, manage application states using ViewModel and design a user-friendly interface. This project also helped me understand the importance of planning application features before implementation.</p>
         </div>
-        <!-- TODO: Replace [LINK] with your Project 1 GitHub repository URL -->
         <a class="button" href="https://github.com/afiqfaizuddin/A211440_Faizuddin_DrNorizal_Project1" target="_blank" rel="noopener noreferrer" aria-label="View EcoFind Project 1 on GitHub">View on GitHub</a>
       </article>
 
@@ -450,6 +554,23 @@ footer {
           <iframe src="https://www.youtube.com/embed/87Hx0AQUFE0" title="EcoFind Project 2 video presentation" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
         <div>
+          <h4>Screenshots</h4>
+          <div class="shots three">
+            <figure class="shot">
+              <span>Screenshot 1<br>images/project2-1.png</span>
+              <img src="images/project2-1.png" alt="Project 2 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+            <figure class="shot">
+              <span>Screenshot 2<br>images/project2-2.png</span>
+              <img src="images/project2-2.png" alt="Project 2 app screenshot 2" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+            <figure class="shot">
+              <span>Screenshot 3<br>images/project2-3.png</span>
+              <img src="images/project2-3.png" alt="Project 2 app screenshot 3" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+            </figure>
+          </div>
+        </div>
+        <div>
           <h4>Problem Statement</h4>
           <p>Although EcoFind provides basic recycling information and navigation features, users also need access to updated recycling centre locations and a way to share information with the community. Project 2 improves the application by integrating GPS location services, external API data, local database storage and Firebase Firestore to provide a more connected recycling experience.</p>
         </div>
@@ -457,7 +578,6 @@ footer {
           <h4>Lessons Learned</h4>
           <p>Through Project 2, I learned how to integrate different technologies into an Android application. I gained practical experience using Retrofit to retrieve recycling centre information from the Overpass API, GPS to identify nearby locations, Room Database for local data storage and Firebase Firestore for cloud integration. This project improved my understanding of how mobile applications interact with external services and manage data.</p>
         </div>
-        <!-- TODO: Replace [LINK] with your Project 2 GitHub repository URL -->
         <a class="button" href="https://github.com/afiqfaizuddin/A211440_Faizuddin_DrNorizal_Project2" target="_blank" rel="noopener noreferrer" aria-label="View EcoFind Project 2 on GitHub">View on GitHub</a>
       </article>
     </div>
