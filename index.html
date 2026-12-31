@@ -307,6 +307,14 @@ footer {
     }
     .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: var(--surface); opacity: 0; }
     .shot img.ok { opacity: 1; }
+    .shot-item { text-align: center; }
+    .shot-item .shot { margin-inline: auto; }
+    .shot-item figcaption {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      color: var(--muted);
+    }
 
 </style>
 </head>
@@ -384,10 +392,13 @@ footer {
         </div>
         <div>
           <h4>Screenshots</h4>
-          <div class="shots">
-            <figure class="shot">
-              <span>Screenshot 1<br>images/lab1-1.png</span>
-              <img src="images/lab1.png" alt="Lab 1 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+          <div class="shots three">
+            <figure class="shot-item">
+              <div class="shot">
+                <span>Screenshot 1<br>images/lab1-1.png</span>
+                <img src="images/lab1-1.png" alt="Lab 1 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+              </div>
+              <figcaption>Home screen</figcaption>
             </figure>
             <p>Basic layout</p>
           </div>
@@ -407,7 +418,7 @@ footer {
         </div>
         <div>
           <h4>Screenshots</h4>
-          <div class="shots">
+          <div class="shots three">
             <figure class="shot">
               <span>Screenshot 1<br>images/lab2-1.png</span>
               <img src="images/lab2-1.png" alt="Lab 2 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
@@ -433,7 +444,7 @@ footer {
         </div>
         <div>
           <h4>Screenshots</h4>
-          <div class="shots">
+          <div class="shots three">
             <figure class="shot">
               <span>Screenshot 1<br>images/lab3-1.png</span>
               <img src="images/lab3-1.png" alt="Lab 3 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
@@ -459,7 +470,7 @@ footer {
         </div>
         <div>
           <h4>Screenshots</h4>
-          <div class="shots">
+          <div class="shots three">
             <figure class="shot">
               <span>Screenshot 1<br>images/lab4-1.png</span>
               <img src="images/lab4-1.png" alt="Lab 4 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
@@ -489,7 +500,7 @@ footer {
         </div>
         <div>
           <h4>Screenshots</h4>
-          <div class="shots">
+          <div class="shots three">
             <figure class="shot">
               <span>Screenshot 1<br>images/lab5-1.png</span>
               <img src="images/lab5-1.png" alt="Lab 5 app screenshot 1" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
