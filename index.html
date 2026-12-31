@@ -315,6 +315,14 @@ footer {
       line-height: 1.4;
       color: var(--muted);
     }
+    .shot-item { text-align: center; }
+    .shot-item.wide { grid-column: 1 / -1; }
+    .shot.landscape { aspect-ratio: 16 / 9; max-width: 100%; }
+    .shot-item figcaption {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
 
 </style>
 </head>
@@ -540,15 +548,15 @@ footer {
               </div>
               <figcaption>Impact card gets data from room database</figcaption>
             </figure>
-          </div>
-            <figure class="shot-item">
-              <div class="shot">
+            <figure class="shot-item wide">
+              <div class="shot landscape">
                 <span>Screenshot 4<br>images/lab5-4.png</span>
                 <img src="images/lab5-4.png" alt="Lab 5 app screenshot 4" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
               </div>
-              <figcaption>Data saved in room database</figcaption>
+              <figcaption>Room database with data saved from recycling value calculation</figcaption>
             </figure>
           </div>
+        </div>
         <div class="reflection">
           <h4>Reflection</h4>
           <p>This lab introduced me to Room Database and how it can be used to store data locally in an Android application. I learned about the relationship between Entity, DAO and Database, as well as how ViewModel helps manage and display stored data.</p>
